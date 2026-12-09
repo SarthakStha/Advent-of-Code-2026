@@ -1,5 +1,5 @@
-from collections import defaultdict
 import heapq
+from collections import defaultdict
 
 TEST_FILEPATH = "./test_input.txt"
 FINAL_FILEPATH = "./final_input.txt"
